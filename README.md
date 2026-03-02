@@ -118,11 +118,11 @@ For your reference, the created images should look like below:
 
 `M_MWithMessage.bmp`
 
-![M_MWithMessage](M_Mwithmsg.bmp)
+![M_MWithMessage](M_MWithMessage.bmp)
 
 `recMessage.bmp`
 
-![recMessage](recCookieMonster.bmp)
+![recMessage](recMessage.bmp)
 
 ---
 
